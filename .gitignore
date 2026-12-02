@@ -1,0 +1,12 @@
+# Archivos generados al ensamblar/enlazar con TASM/TLINK
+*.EXE
+*.exe
+*.OBJ
+*.obj
+*.MAP
+*.map
+*.TR
+*.tr
+
+# Herramientas de Borland (TASM, TLINK, TD, etc.): software propietario, no se redistribuye
+asm/Tools/
